@@ -1,0 +1,6 @@
+{
+  "name": "GitTerra",
+  "description": "Interactive 3D architectural visualization tool that transforms any public GitHub repository into a rotatable isometric brutalist city diorama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
